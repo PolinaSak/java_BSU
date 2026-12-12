@@ -6,7 +6,7 @@ public final class Discriminants {
 
     private Discriminants() {
     }
-
+    
     public static final DiscriminantCalculator CUSTOM =
             (a, b, c) -> b * b - 4 * a * c;
 
